@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-09T10:49:26 IST" name="Suite" finished-at="2026-05-09T10:50:11 IST" duration-ms="45129">
+    <groups>
+      <group name="SignupLogin">
+        <method signature="Tc_001_Signup_login.verify_Signup_login()[pri:0, instance:com.tests.Tc_001_Signup_login@5c42d2b7]" name="verify_Signup_login" class="com.tests.Tc_001_Signup_login"/>
+      </group> <!-- SignupLogin -->
+    </groups>
+    <test started-at="2026-05-09T10:49:26 IST" name="chrometest" finished-at="2026-05-09T10:50:11 IST" duration-ms="45129">
+      <class name="com.tests.Tc_001_Signup_login">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:com.tests.Tc_001_Signup_login@5c42d2b7]" started-at="2026-05-09T10:49:27 IST" name="setUp" finished-at="2026-05-09T10:49:42 IST" duration-ms="15307" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verify_Signup_login()[pri:0, instance:com.tests.Tc_001_Signup_login@5c42d2b7]" started-at="2026-05-09T10:49:42 IST" name="verify_Signup_login" finished-at="2026-05-09T10:50:10 IST" duration-ms="27983" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Signup_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.tests.Tc_001_Signup_login@5c42d2b7]" started-at="2026-05-09T10:50:10 IST" name="tearDown" finished-at="2026-05-09T10:50:11 IST" duration-ms="1134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.tests.Tc_001_Signup_login -->
+    </test> <!-- chrometest -->
+  </suite> <!-- Suite -->
+</testng-results>

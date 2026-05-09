@@ -1,0 +1,1214 @@
+2026-04-27 23:34:31.839 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-27 23:34:43.315 INFO  com.tests.AutomationYoutube -*****Started the execution********
+2026-04-27 23:34:45.029 INFO  com.tests.AutomationYoutube -***** Clicked on Sign/Login button ****
+2026-04-27 23:34:45.034 INFO  com.tests.AutomationYoutube -******* Landed on Login Page ******
+2026-04-27 23:34:57.010 ERROR com.tests.AutomationYoutube -test failed
+2026-04-27 23:40:33.615 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-27 23:40:40.005 INFO  com.tests.AutomationYoutube -*****Started the execution********
+2026-04-27 23:40:41.719 INFO  com.tests.AutomationYoutube -***** Clicked on Sign/Login button ****
+2026-04-27 23:40:41.733 INFO  com.tests.AutomationYoutube -******* Landed on Login Page ******
+2026-04-27 23:40:56.084 ERROR com.tests.AutomationYoutube -test failed
+2026-04-27 23:51:53.911 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-27 23:51:54.222 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-27 23:52:00.562 INFO  com.tests.AutomationYoutube -*****Started the execution********
+2026-04-27 23:52:02.291 INFO  com.tests.AutomationYoutube -***** Clicked on Sign/Login button ****
+2026-04-27 23:52:02.294 INFO  com.tests.AutomationYoutube -******* Landed on Login Page ******
+2026-04-27 23:52:14.247 ERROR com.tests.AutomationYoutube -test failed
+2026-04-27 23:52:14.247 DEBUG com.tests.AutomationYoutube -debug
+2026-04-27 23:57:57.560 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-27 23:57:57.886 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-27 23:58:24.914 INFO  com.tests.AutomationYoutube -*****Started the execution********
+2026-04-27 23:58:26.368 INFO  com.tests.AutomationYoutube -***** Clicked on Sign/Login button ****
+2026-04-27 23:58:26.370 INFO  com.tests.AutomationYoutube -******* Landed on Login Page ******
+2026-04-27 23:58:26.548 INFO  com.tests.AutomationYoutube -***** Entered the email ******
+2026-04-27 23:58:26.650 INFO  com.tests.AutomationYoutube -****** Entered the password ******
+2026-04-27 23:58:26.909 INFO  com.tests.AutomationYoutube - ***** Clicked on Login button ******
+2026-04-27 23:58:26.909 INFO  com.tests.AutomationYoutube - ****** After the Login ******
+2026-04-27 23:58:37.795 ERROR com.tests.AutomationYoutube -test failed
+2026-04-27 23:58:37.795 DEBUG com.tests.AutomationYoutube -debug
+2026-04-28 00:05:34.901 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-28 00:05:35.221 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-28 00:05:45.839 INFO  com.tests.AutomationYoutube -*****Started the execution********
+2026-04-28 00:05:47.593 INFO  com.tests.AutomationYoutube -***** Clicked on Sign/Login button ****
+2026-04-28 00:05:47.596 INFO  com.tests.AutomationYoutube -******* Landed on Login Page ******
+2026-04-28 00:05:47.715 INFO  com.tests.AutomationYoutube -***** Entered the email ******
+2026-04-28 00:05:47.919 INFO  com.tests.AutomationYoutube -****** Entered the password ******
+2026-04-28 00:05:48.952 INFO  com.tests.AutomationYoutube - ***** Clicked on Login button ******
+2026-04-28 00:05:59.007 ERROR com.tests.AutomationYoutube -test failed
+2026-04-28 00:05:59.007 DEBUG com.tests.AutomationYoutube -debug
+2026-04-28 08:32:12.261 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-28 08:32:12.573 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-28 08:32:20.968 INFO  com.tests.AutomationYoutube -*****Started the execution********
+2026-04-28 08:32:22.821 INFO  com.tests.AutomationYoutube -***** Clicked on Sign/Login button ****
+2026-04-28 08:32:22.825 INFO  com.tests.AutomationYoutube -******* Landed on Login Page ******
+2026-04-28 08:32:22.945 INFO  com.tests.AutomationYoutube -***** Entered the email ******
+2026-04-28 08:32:23.117 INFO  com.tests.AutomationYoutube -****** Entered the password ******
+2026-04-28 08:32:24.594 INFO  com.tests.AutomationYoutube - ***** Clicked on Login button ******
+2026-04-28 08:32:34.623 ERROR com.tests.AutomationYoutube -test failed
+2026-04-28 08:32:34.623 DEBUG com.tests.AutomationYoutube -debug
+2026-04-28 08:34:36.806 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-28 08:34:37.122 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-28 08:34:43.072 INFO  com.tests.AutomationYoutube -*****Started the execution********
+2026-04-28 08:34:44.363 INFO  com.tests.AutomationYoutube -***** Clicked on Sign/Login button ****
+2026-04-28 08:34:44.367 INFO  com.tests.AutomationYoutube -******* Landed on Login Page ******
+2026-04-28 08:34:44.487 INFO  com.tests.AutomationYoutube -***** Entered the email ******
+2026-04-28 08:34:44.624 INFO  com.tests.AutomationYoutube -****** Entered the password ******
+2026-04-28 08:34:45.672 INFO  com.tests.AutomationYoutube - ***** Clicked on Login button ******
+2026-04-28 08:34:55.735 ERROR com.tests.AutomationYoutube -test failed
+2026-04-28 08:34:55.735 DEBUG com.tests.AutomationYoutube -debug
+2026-04-28 13:08:27.286 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 13:08:27.804 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 13:10:12.927 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 13:10:13.357 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 13:11:14.063 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 13:11:14.493 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 13:12:36.922 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-28 13:12:37.386 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-28 13:12:46.837 INFO  com.tests.AutomationYoutube -*****Started the execution********
+2026-04-28 13:12:48.203 INFO  com.tests.AutomationYoutube -***** Clicked on Sign/Login button ****
+2026-04-28 13:12:48.210 INFO  com.tests.AutomationYoutube -******* Landed on Login Page ******
+2026-04-28 13:12:48.424 INFO  com.tests.AutomationYoutube -***** Entered the email ******
+2026-04-28 13:12:48.751 INFO  com.tests.AutomationYoutube -****** Entered the password ******
+2026-04-28 13:12:49.144 INFO  com.tests.AutomationYoutube - ***** Clicked on Login button ******
+2026-04-28 13:13:02.145 ERROR com.tests.AutomationYoutube -test failed
+2026-04-28 13:13:02.145 DEBUG com.tests.AutomationYoutube -debug
+2026-04-28 13:14:45.748 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse-154103747\testng-customsuite.xml"
+2026-04-28 13:14:46.169 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:14:46.174 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2026-04-28 13:14:46.178 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.178 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:14:46.179 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.179 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:14:46.180 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.181 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:14:46.191 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2026-04-28 13:14:46.207 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+2026-04-28 13:14:46.210 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.211 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 13:14:46.212 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.212 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:14:46.214 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.214 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:14:46.216 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.217 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:14:46.217 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.218 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:14:46.222 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.222 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:14:46.222 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.222 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:14:46.224 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:14:46.225 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 13:14:46.227 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.228 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 13:14:46.228 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:14:46.228 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:14:46.242 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse-154103747\testng-customsuite.xml
+
+2026-04-28 13:14:46.275 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+2026-04-28 13:15:05.995 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@5327a06e: 89 ms
+2026-04-28 13:15:05.996 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@451f87af: 1 ms
+2026-04-28 13:15:06.006 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@2d2acd89: 10 ms
+2026-04-28 13:15:06.016 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@64bfd6fd: 10 ms
+2026-04-28 13:15:06.024 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@1f193686: 8 ms
+2026-04-28 13:15:06.025 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@31e72cbc: 1 ms
+2026-04-28 13:15:43.571 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse--1735890120\testng-customsuite.xml"
+2026-04-28 13:15:43.939 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:15:43.943 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 13:15:43.947 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:43.948 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:43.949 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:43.949 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:43.951 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:43.952 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:43.965 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2026-04-28 13:15:43.980 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2026-04-28 13:15:43.983 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:43.984 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:43.986 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:43.986 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:43.988 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:43.988 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:43.990 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:43.990 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:43.991 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:43.991 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:43.996 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:43.996 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:43.996 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:43.996 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:43.998 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:15:43.999 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:44.001 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:44.002 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:44.002 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:15:44.002 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:15:44.016 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse--1735890120\testng-customsuite.xml
+
+2026-04-28 13:15:44.048 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+2026-04-28 13:16:03.381 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@6fc3e1a4: 89 ms
+2026-04-28 13:16:03.409 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@1d25c1c: 28 ms
+2026-04-28 13:16:03.421 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@4a5905d9: 12 ms
+2026-04-28 13:16:03.431 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@4cbf4f53: 10 ms
+2026-04-28 13:16:03.443 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@9d1a267: 12 ms
+2026-04-28 13:16:03.443 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@58a4a74d: 0 ms
+2026-04-28 13:19:39.364 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse-1130437756\testng-customsuite.xml"
+2026-04-28 13:19:39.738 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2026-04-28 13:19:39.744 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2026-04-28 13:19:39.746 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.747 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.748 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.748 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.748 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.749 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.759 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+2026-04-28 13:19:39.774 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+2026-04-28 13:19:39.777 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.778 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.779 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.779 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.780 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.780 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.782 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.782 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.784 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.784 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.789 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.789 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.789 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.789 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.791 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.792 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.795 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.795 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.795 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:19:39.796 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:19:39.811 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse-1130437756\testng-customsuite.xml
+
+2026-04-28 13:19:39.845 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 9 ms.
+2026-04-28 13:19:53.104 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@314ed053: 96 ms
+2026-04-28 13:19:53.126 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@7d37f1c: 22 ms
+2026-04-28 13:19:53.141 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@1f966492: 14 ms
+2026-04-28 13:19:53.153 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@1549bba7: 11 ms
+2026-04-28 13:19:53.165 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@e04ccf8: 12 ms
+2026-04-28 13:19:53.165 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@51d143a1: 0 ms
+2026-04-28 13:24:13.874 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 13:24:14.311 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 13:26:26.213 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse-1665807366\testng-customsuite.xml"
+2026-04-28 13:26:26.599 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:26:26.604 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2026-04-28 13:26:26.607 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:26:26.607 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.608 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:26:26.608 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.609 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:26:26.609 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.619 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 6 ms.
+2026-04-28 13:26:26.634 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2026-04-28 13:26:26.637 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:26:26.637 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.639 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:26:26.639 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.640 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:26:26.641 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.643 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:26:26.644 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.645 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:26:26.645 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.648 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:26:26.649 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.649 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:26:26.649 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.651 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:26:26.651 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.651 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:26:26.651 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.651 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:26:26.651 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:26:26.667 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse-1665807366\testng-customsuite.xml
+
+2026-04-28 13:26:26.702 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+2026-04-28 13:26:40.650 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@314ed053: 96 ms
+2026-04-28 13:26:40.676 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@7d37f1c: 25 ms
+2026-04-28 13:26:40.706 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@1f966492: 30 ms
+2026-04-28 13:26:40.718 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@1549bba7: 11 ms
+2026-04-28 13:26:40.731 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@e04ccf8: 13 ms
+2026-04-28 13:26:40.731 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@51d143a1: 0 ms
+2026-04-28 13:27:17.061 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse-1751129677\testng-customsuite.xml"
+2026-04-28 13:27:17.433 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:27:17.438 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2026-04-28 13:27:17.440 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.440 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.441 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.441 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.443 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.443 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.454 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+2026-04-28 13:27:17.468 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 13 ms.
+2026-04-28 13:27:17.470 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.471 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.472 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.472 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.474 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.474 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.476 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.477 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.477 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.478 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 13:27:17.481 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.481 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.482 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.482 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.485 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:27:17.485 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.487 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.488 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.488 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:27:17.488 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:27:17.503 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse-1751129677\testng-customsuite.xml
+
+2026-04-28 13:27:17.532 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+2026-04-28 13:27:26.923 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@54aca26f: 96 ms
+2026-04-28 13:27:26.947 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@cc239ba: 24 ms
+2026-04-28 13:27:26.960 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@21a66d45: 12 ms
+2026-04-28 13:27:26.971 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@35636217: 11 ms
+2026-04-28 13:27:26.985 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@4f82663e: 13 ms
+2026-04-28 13:27:26.985 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@e04ccf8: 0 ms
+2026-04-28 13:29:07.162 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse--869289457\testng-customsuite.xml"
+2026-04-28 13:29:07.522 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:29:07.528 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 13:29:07.530 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:29:07.530 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.532 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:29:07.532 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.532 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:29:07.532 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.542 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+2026-04-28 13:29:07.558 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+2026-04-28 13:29:07.561 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:29:07.561 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.563 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:29:07.563 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.563 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:29:07.564 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 13:29:07.565 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:29:07.565 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.567 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:29:07.567 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.573 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:29:07.573 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.573 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:29:07.573 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.575 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:29:07.575 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.577 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:29:07.577 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.577 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:29:07.578 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:29:07.591 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse--869289457\testng-customsuite.xml
+
+2026-04-28 13:29:07.621 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+2026-04-28 13:29:17.607 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@314ed053: 111 ms
+2026-04-28 13:29:17.627 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@7d37f1c: 20 ms
+2026-04-28 13:29:17.641 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@1f966492: 13 ms
+2026-04-28 13:29:17.652 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@1549bba7: 10 ms
+2026-04-28 13:29:17.667 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@e04ccf8: 15 ms
+2026-04-28 13:29:17.668 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@51d143a1: 1 ms
+2026-04-28 13:31:15.488 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse-504480300\testng-customsuite.xml"
+2026-04-28 13:31:15.858 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:31:15.864 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2026-04-28 13:31:15.867 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.868 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.868 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.869 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.870 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.870 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.881 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2026-04-28 13:31:15.897 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+2026-04-28 13:31:15.900 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.900 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.901 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.902 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.902 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.903 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.905 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.905 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.906 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.907 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.910 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.911 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.911 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.911 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.913 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.913 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.916 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.916 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.916 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:31:15.916 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:31:15.930 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse-504480300\testng-customsuite.xml
+
+2026-04-28 13:31:15.965 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+2026-04-28 13:31:25.993 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@314ed053: 100 ms
+2026-04-28 13:31:26.013 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@7d37f1c: 20 ms
+2026-04-28 13:31:26.028 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@1f966492: 15 ms
+2026-04-28 13:31:26.040 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@1549bba7: 12 ms
+2026-04-28 13:31:26.055 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@e04ccf8: 14 ms
+2026-04-28 13:31:26.055 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@51d143a1: 0 ms
+2026-04-28 13:41:59.899 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse-682493681\testng-customsuite.xml"
+2026-04-28 13:42:00.302 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:42:00.309 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2026-04-28 13:42:00.312 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.313 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.314 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.314 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.315 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.315 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.326 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2026-04-28 13:42:00.341 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2026-04-28 13:42:00.345 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.345 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.347 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.347 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.348 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.348 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.351 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.351 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.352 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.352 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.356 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.357 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.357 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.357 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.359 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:42:00.360 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 13:42:00.362 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.362 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.363 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:42:00.363 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:42:00.377 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse-682493681\testng-customsuite.xml
+
+2026-04-28 13:42:00.425 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 11 ms.
+2026-04-28 13:42:11.065 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@24e08d59: 124 ms
+2026-04-28 13:42:11.092 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@7cb2651f: 27 ms
+2026-04-28 13:42:11.109 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@3cd59ef5: 17 ms
+2026-04-28 13:42:11.121 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@35835e65: 11 ms
+2026-04-28 13:42:11.140 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@7ce9e05a: 18 ms
+2026-04-28 13:42:11.141 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@4992613f: 0 ms
+2026-04-28 13:46:03.190 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse--409287424\testng-customsuite.xml"
+2026-04-28 13:46:03.633 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.638 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2026-04-28 13:46:03.641 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.641 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.643 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.643 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.644 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.644 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.655 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2026-04-28 13:46:03.671 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+2026-04-28 13:46:03.674 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.675 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.677 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.677 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.678 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.678 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.680 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.680 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.681 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.681 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.685 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.685 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.686 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.686 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.688 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.689 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 13:46:03.691 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.692 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.692 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:46:03.692 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:46:03.710 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse--409287424\testng-customsuite.xml
+
+2026-04-28 13:46:03.748 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 9 ms.
+2026-04-28 13:46:15.470 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@24e08d59: 117 ms
+2026-04-28 13:46:15.492 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@7cb2651f: 22 ms
+2026-04-28 13:46:15.507 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@3cd59ef5: 15 ms
+2026-04-28 13:46:15.522 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@35835e65: 15 ms
+2026-04-28 13:46:15.536 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@7ce9e05a: 14 ms
+2026-04-28 13:46:15.536 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@4992613f: 0 ms
+2026-04-28 13:49:35.730 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse--890701888\testng-customsuite.xml"
+2026-04-28 13:49:36.126 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:49:36.133 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2026-04-28 13:49:36.137 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.137 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.138 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.138 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.139 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.139 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.151 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 9 ms.
+2026-04-28 13:49:36.167 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+2026-04-28 13:49:36.169 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.170 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.172 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.172 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.173 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.173 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.175 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.175 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.176 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.176 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.180 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.181 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.181 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.181 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.182 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.184 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 13:49:36.186 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.186 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.186 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:49:36.186 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:49:36.200 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse--890701888\testng-customsuite.xml
+
+2026-04-28 13:49:36.232 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 9 ms.
+2026-04-28 13:49:47.974 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@11de56e6: 114 ms
+2026-04-28 13:49:47.998 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@2257fadf: 23 ms
+2026-04-28 13:49:48.017 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@26a4551a: 18 ms
+2026-04-28 13:49:48.033 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@1ad8df52: 14 ms
+2026-04-28 13:49:48.048 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@9fec931: 15 ms
+2026-04-28 13:49:48.048 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@5cbd159f: 0 ms
+2026-04-28 13:56:50.659 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse--2075301591\testng-customsuite.xml"
+2026-04-28 13:56:51.019 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:56:51.023 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2026-04-28 13:56:51.026 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.026 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.027 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.027 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.029 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.030 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.042 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2026-04-28 13:56:51.058 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+2026-04-28 13:56:51.061 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.062 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 13:56:51.063 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.063 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.065 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.065 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.067 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.068 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.069 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.069 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.072 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.072 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.074 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.074 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.076 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 13:56:51.076 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.079 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.079 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.079 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 13:56:51.079 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 13:56:51.094 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse--2075301591\testng-customsuite.xml
+
+2026-04-28 13:56:51.125 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+2026-04-28 13:57:01.404 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@cc239ba: 102 ms
+2026-04-28 13:57:01.425 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@1549bba7: 21 ms
+2026-04-28 13:57:01.437 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@66bacdbc: 12 ms
+2026-04-28 13:57:01.448 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@62b969c4: 10 ms
+2026-04-28 13:57:01.462 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@776802b0: 14 ms
+2026-04-28 13:57:01.463 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@64c4c01: 1 ms
+2026-04-28 14:02:55.886 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse--1591183494\testng-customsuite.xml"
+2026-04-28 14:02:56.258 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 14:02:56.264 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2026-04-28 14:02:56.267 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.267 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.268 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.268 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.269 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.270 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.281 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2026-04-28 14:02:56.295 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2026-04-28 14:02:56.298 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.299 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 14:02:56.301 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.301 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.302 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.302 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.304 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.304 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.306 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.306 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.311 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.311 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.311 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.311 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.313 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 14:02:56.313 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.316 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.316 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.316 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:02:56.316 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:02:56.329 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse--1591183494\testng-customsuite.xml
+
+2026-04-28 14:02:56.360 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+2026-04-28 14:03:23.847 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@211febf3: 113 ms
+2026-04-28 14:03:23.869 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@5eb2172: 22 ms
+2026-04-28 14:03:23.883 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@3d278b4d: 14 ms
+2026-04-28 14:03:23.898 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@3e48d38: 15 ms
+2026-04-28 14:03:23.911 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@10fbbdb: 12 ms
+2026-04-28 14:03:23.911 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@23f3dbf0: 0 ms
+2026-04-28 14:03:47.083 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse-648717333\testng-customsuite.xml"
+2026-04-28 14:03:47.438 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2026-04-28 14:03:47.444 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2026-04-28 14:03:47.447 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.447 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.448 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.449 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.450 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.450 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.462 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+2026-04-28 14:03:47.476 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2026-04-28 14:03:47.479 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.479 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.480 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.481 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.481 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.482 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.483 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.484 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.484 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.484 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.488 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.489 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.489 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.489 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.491 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 14:03:47.492 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 14:03:47.494 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.494 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.494 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:03:47.495 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:03:47.509 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse-648717333\testng-customsuite.xml
+
+2026-04-28 14:03:47.539 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+2026-04-28 14:04:02.054 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@6c575325: 101 ms
+2026-04-28 14:04:02.076 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@4d0753c9: 22 ms
+2026-04-28 14:04:02.090 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@1108adc8: 12 ms
+2026-04-28 14:04:02.100 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@ca93621: 10 ms
+2026-04-28 14:04:02.111 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@6c806c8b: 11 ms
+2026-04-28 14:04:02.111 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@6dfcffb5: 0 ms
+2026-04-28 14:04:42.539 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse--673203267\testng-customsuite.xml"
+2026-04-28 14:04:42.899 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2026-04-28 14:04:42.904 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2026-04-28 14:04:42.906 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.906 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.907 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.907 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.908 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.908 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.919 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+2026-04-28 14:04:42.933 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 13 ms.
+2026-04-28 14:04:42.935 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.936 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.937 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.937 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.938 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.939 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.941 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.941 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.942 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.942 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.946 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.946 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.947 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.947 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.949 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.949 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.951 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.952 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.952 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:04:42.952 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:04:42.965 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse--673203267\testng-customsuite.xml
+
+2026-04-28 14:04:42.995 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+2026-04-28 14:05:00.611 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@68fe48d7: 82 ms
+2026-04-28 14:05:00.613 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@3d8b319e: 2 ms
+2026-04-28 14:05:00.622 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@10acd6: 9 ms
+2026-04-28 14:05:00.630 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@6240651f: 8 ms
+2026-04-28 14:05:00.639 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@43da41e: 8 ms
+2026-04-28 14:05:00.640 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@148c7c4b: 1 ms
+2026-04-28 14:08:37.959 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse--712910669\testng-customsuite.xml"
+2026-04-28 14:08:38.313 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 14:08:38.318 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2026-04-28 14:08:38.321 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.322 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:08:38.323 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.323 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:08:38.325 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.325 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:08:38.338 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2026-04-28 14:08:38.354 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+2026-04-28 14:08:38.357 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.358 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 14:08:38.359 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.360 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:08:38.360 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.360 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:08:38.362 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.362 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:08:38.364 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.364 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:08:38.368 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.368 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:08:38.369 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.369 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:08:38.370 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.372 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 14:08:38.374 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.374 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:08:38.374 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:08:38.374 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:08:38.386 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse--712910669\testng-customsuite.xml
+
+2026-04-28 14:08:38.422 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 9 ms.
+2026-04-28 14:09:06.775 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@37fdfb05: 101 ms
+2026-04-28 14:09:06.797 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@28d79cba: 22 ms
+2026-04-28 14:09:06.809 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@432034a: 12 ms
+2026-04-28 14:09:06.834 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@35d3ab60: 24 ms
+2026-04-28 14:09:06.847 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@675ffd1d: 12 ms
+2026-04-28 14:09:06.848 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@56303475: 0 ms
+2026-04-28 14:09:27.665 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse-501634339\testng-customsuite.xml"
+2026-04-28 14:09:28.030 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 14:09:28.034 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2026-04-28 14:09:28.036 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.036 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.038 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.038 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.039 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.039 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.049 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+2026-04-28 14:09:28.062 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 13 ms.
+2026-04-28 14:09:28.065 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.065 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.067 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.067 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.068 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.068 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.070 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.070 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.072 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.072 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.075 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.076 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.076 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.076 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.078 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 14:09:28.078 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.081 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.081 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.081 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 14:09:28.081 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 14:09:28.098 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse-501634339\testng-customsuite.xml
+
+2026-04-28 14:09:28.136 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+2026-04-28 14:09:47.876 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@8a98f38: 98 ms
+2026-04-28 14:09:47.898 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@129fed45: 22 ms
+2026-04-28 14:09:47.912 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@165e389b: 14 ms
+2026-04-28 14:09:47.927 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@5eed2d86: 14 ms
+2026-04-28 14:09:47.943 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@1d0a61c8: 16 ms
+2026-04-28 14:09:47.943 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@46731692: 0 ms
+2026-04-28 16:52:54.966 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse-571109063\testng-customsuite.xml"
+2026-04-28 16:52:55.316 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.318 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.322 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.323 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.323 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.323 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.324 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.324 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.333 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 6 ms.
+2026-04-28 16:52:55.345 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 11 ms.
+2026-04-28 16:52:55.348 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.349 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.350 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.350 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.351 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.351 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.352 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.353 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.353 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.353 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.357 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.358 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.358 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.358 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.359 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 16:52:55.359 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.361 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.362 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 16:52:55.362 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 16:52:55.362 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 16:52:55.375 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse-571109063\testng-customsuite.xml
+
+2026-04-28 16:52:55.410 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+2026-04-28 16:53:12.877 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@12abdfb: 73 ms
+2026-04-28 16:53:12.892 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@46d63dbb: 14 ms
+2026-04-28 16:53:12.901 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@760cf594: 9 ms
+2026-04-28 16:53:12.910 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@173797f0: 9 ms
+2026-04-28 16:53:12.921 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@69a2b3b6: 11 ms
+2026-04-28 16:53:12.921 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@4f3e7344: 0 ms
+2026-04-28 17:04:45.971 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse--564305199\testng-customsuite.xml"
+2026-04-28 17:04:46.305 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.309 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-28 17:04:46.311 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.311 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.311 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.312 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.312 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.312 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.322 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 6 ms.
+2026-04-28 17:04:46.337 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2026-04-28 17:04:46.339 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.340 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.341 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.341 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.341 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.342 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.343 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.343 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.344 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.344 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.348 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.348 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.348 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.349 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.350 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-04-28 17:04:46.350 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.353 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.353 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.353 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-28 17:04:46.353 INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-28 17:04:46.362 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\AppData\Local\Temp\testng-eclipse--564305199\testng-customsuite.xml
+
+2026-04-28 17:04:46.387 INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+2026-04-28 17:05:01.918 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@3bd3d05e: 66 ms
+2026-04-28 17:05:01.920 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@588307f7: 2 ms
+2026-04-28 17:05:01.927 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@4d27d9d: 7 ms
+2026-04-28 17:05:01.934 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@5eb2172: 7 ms
+2026-04-28 17:05:01.941 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@444cc791: 7 ms
+2026-04-28 17:05:01.941 INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@1c5c616f: 0 ms
+2026-04-28 17:06:27.014 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 17:06:27.346 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 17:08:04.482 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 17:08:04.812 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 17:09:34.592 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 17:09:34.949 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 17:15:14.704 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 17:15:15.077 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 17:18:05.004 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 17:18:05.368 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 17:22:31.069 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 17:22:31.430 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 17:26:02.062 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-28 17:26:02.479 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-28 17:26:08.889 INFO  com.tests.AutomationYoutube -*****Started the execution********
+2026-04-28 17:26:09.851 INFO  com.tests.AutomationYoutube -***** Clicked on Sign/Login button ****
+2026-04-28 17:26:09.854 INFO  com.tests.AutomationYoutube -******* Landed on Login Page ******
+2026-04-28 17:26:10.096 INFO  com.tests.AutomationYoutube -***** Entered the email ******
+2026-04-28 17:26:10.195 INFO  com.tests.AutomationYoutube -****** Entered the password ******
+2026-04-28 17:26:11.029 INFO  com.tests.AutomationYoutube - ***** Clicked on Login button ******
+2026-04-28 17:26:26.119 ERROR com.tests.AutomationYoutube -test failed
+2026-04-28 17:26:26.119 DEBUG com.tests.AutomationYoutube -debug
+2026-04-28 17:27:17.578 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 17:27:17.919 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 17:33:22.458 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 17:33:22.791 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 17:37:33.495 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 17:37:33.826 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 17:52:56.102 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 17:52:56.421 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 18:05:20.677 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-04-28 18:05:21.015 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-04-28 18:05:28.900 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-04-28 18:05:28.936 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-04-28 18:05:38.553 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-04-29 09:30:11.516 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-29 09:30:12.043 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-29 09:32:25.057 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-29 09:32:25.479 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-29 09:33:21.922 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-29 09:33:22.362 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-29 09:34:50.067 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-29 09:34:50.515 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-29 09:35:20.830 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-04-29 09:35:20.892 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-04-29 09:35:31.822 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-04-29 09:36:05.588 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-29 09:36:06.034 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-29 09:37:10.671 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-04-29 09:37:10.722 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-04-29 09:37:26.881 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-04-29 09:38:54.168 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-04-29 09:38:54.629 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-04-29 09:39:02.197 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-04-29 09:39:02.281 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-04-29 09:39:08.639 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-04-29 09:39:18.718 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-04-29 09:39:23.167 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-04-29 09:39:23.179 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-03 17:08:33.964 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\AppData\Local\Temp\testng-eclipse--2120370975\testng-customsuite.xml"
+2026-05-03 17:17:25.071 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-03 17:17:25.422 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-03 17:17:34.496 INFO  com.tests.Tc_001_LoginDDT -Browser launched successfully
+2026-05-03 17:17:34.543 INFO  com.tests.Tc_001_LoginDDT -Website popups removed
+2026-05-03 17:17:34.852 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:34.854 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:34.860 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.655 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.655 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.657 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.696 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.696 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.696 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.740 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.740 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.740 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.772 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.774 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.774 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.802 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.803 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.803 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.825 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.825 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.825 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.859 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.863 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.863 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.889 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.889 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.892 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.916 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.916 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.916 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.948 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.948 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.949 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.972 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.972 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.972 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:35.995 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:35.997 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:35.997 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:36.011 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:36.011 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:36.011 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:36.042 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:36.042 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:36.044 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:36.065 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:36.067 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:36.067 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:17:36.081 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:17:36.088 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:17:36.088 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:18:48.901 INFO  com.tests.Tc_001_LoginDDT -Browser closed successfully
+2026-05-03 17:27:25.098 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-03 17:27:25.500 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-03 17:27:30.901 INFO  com.tests.Tc_001_LoginDDT -Browser launched successfully
+2026-05-03 17:27:30.972 INFO  com.tests.Tc_001_LoginDDT -Website popups removed
+2026-05-03 17:27:31.352 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:31.358 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:31.360 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.252 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.252 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.257 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.300 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.303 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.305 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.353 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.355 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.357 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.389 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.392 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.392 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.424 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.428 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.428 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.455 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.457 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.457 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.486 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.486 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.488 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.513 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.514 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.515 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.540 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.540 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.540 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.563 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.563 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.563 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.586 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.586 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.590 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.609 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.609 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.609 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.632 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.633 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.634 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.650 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.655 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.655 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.675 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.675 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.675 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:27:32.697 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-03 17:27:32.697 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-03 17:27:32.697 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+2026-05-03 17:28:40.266 INFO  com.tests.Tc_001_LoginDDT -Browser closed successfully
+2026-05-04 14:13:42.172 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-04 14:14:41.268 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-04 14:14:41.546 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-04 14:17:08.061 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-04 14:17:08.334 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-04 14:21:04.534 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-04 14:21:04.759 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-04 14:22:52.224 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-04 14:22:52.453 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-04 14:24:08.463 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-04 14:25:57.634 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-05 12:20:36.108 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-05 12:20:36.484 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-05 12:20:41.704 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-05 12:26:45.835 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-05 12:26:46.244 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-05 12:28:43.998 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-05 12:28:44.329 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-05 12:28:47.618 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-05 12:38:08.857 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-05 12:38:09.184 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-05 12:38:14.855 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-05 12:38:14.939 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-05 12:38:26.760 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-05 12:41:23.260 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-05 12:41:23.636 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-05 12:41:29.571 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-05 12:41:29.639 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-05 12:41:41.182 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-05 12:44:56.721 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-05 12:44:57.062 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-05 12:45:02.655 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-05 12:45:02.680 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-05 12:45:06.820 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-05 12:46:20.740 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml"
+2026-05-05 12:46:21.110 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\groups.xml
+
+2026-05-05 12:46:28.362 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-05 12:46:28.430 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-05 12:46:32.583 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-05 12:47:58.066 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-05 12:49:22.227 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-08 11:43:48.250 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 11:43:48.529 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-08 11:46:46.961 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 11:46:47.198 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-08 11:51:37.030 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 11:51:37.288 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-08 17:47:31.544 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 17:47:31.944 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-08 17:48:04.723 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-08 17:53:54.139 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 17:53:54.550 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-08 17:54:16.859 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-08 17:56:14.440 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 17:56:14.743 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-08 17:56:37.839 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-08 18:07:04.711 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 18:07:05.109 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-08 18:07:21.990 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-08 18:07:22.028 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-08 18:07:47.501 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-08 18:08:27.063 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 18:08:27.334 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-08 18:10:59.890 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 18:11:00.177 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-08 18:39:58.683 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 18:42:44.491 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 18:45:09.100 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 18:52:16.498 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-08 18:54:57.638 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 09:53:55.814 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 09:55:20.533 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 09:58:02.740 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 09:58:03.229 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-09 10:02:48.028 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 10:02:48.476 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-09 10:08:29.959 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 10:08:30.496 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-09 10:08:51.713 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-09 10:08:51.782 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-09 10:09:06.056 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-09 10:16:58.670 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 10:16:59.157 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-09 10:17:10.050 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-09 10:17:10.149 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-09 10:17:42.681 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-09 10:31:02.079 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 10:31:02.636 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-09 10:31:11.651 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-09 10:31:11.731 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-09 10:31:59.495 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-09 10:49:25.894 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 10:49:26.453 INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml
+
+2026-05-09 10:49:42.339 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-09 10:49:42.398 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-09 10:50:11.606 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-09 10:50:53.077 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 10:51:10.923 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-09 10:51:10.965 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-09 10:51:33.521 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-09 10:52:58.556 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 10:53:08.757 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-09 10:53:08.834 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-09 10:53:40.666 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-09 11:24:41.782 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 11:24:49.410 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-09 11:24:57.512 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-09 11:25:26.594 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
+2026-05-09 12:54:48.296 DEBUG org.testng.TestNG -suiteXmlPath: "C:\Users\91709\eclipse-workspace\SampleTrainingAutomation\testng.xml"
+2026-05-09 12:54:57.593 INFO  com.tests.Tc_001_Signup_login -Browser launched successfully
+2026-05-09 12:54:57.764 INFO  com.tests.Tc_001_Signup_login -Website popups removed
+2026-05-09 12:55:22.708 INFO  com.tests.Tc_001_Signup_login -Browser closed successfully
